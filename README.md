@@ -1,6 +1,4 @@
-👋 Hey, I'm Whiskry
-
-🇹🇷 A 15-year-old Turkish game developer in progress.  
+I'm Whiskry
 Founder Of RUTH STUDIOS
 
 <!--
